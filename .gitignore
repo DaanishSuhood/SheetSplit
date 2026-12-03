@@ -5,3 +5,6 @@
 Thumbs.db
 desktop.ini
 .vscode/
+
+# Output of publish.ps1 - published as a GitHub Release
+artifacts/
