@@ -249,3 +249,9 @@ gh release create v1.1.0 artifacts\publish\SheetSplit.exe artifacts\installer\Sh
   in progress.
 - Windows only, and the source is a local path — a workbook open in Excel elsewhere can block the
   read-only open.
+
+## License
+
+[MIT](LICENSE)
+
+The released exe contains the AutoHotkey v2 interpreter, which is under the GNU GPL v2. See [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
