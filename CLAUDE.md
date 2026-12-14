@@ -27,7 +27,8 @@ repos.
 
 - `SheetSplit.exe` embeds the AutoHotkey interpreter (GPLv2). `THIRD-PARTY-NOTICES.txt` (the notice plus the
   GPLv2 text) is in the repo root and the installer copies it beside `LICENSE.txt`. Keep both; the app's own
-  code stays MIT.
+  code stays MIT. Attach the file to every release too: it is the portable exe's only copy, and the
+  About box points to it.
 - **The source workbook is never changed.** It is opened read-only (links not updated, an empty password so a
   protected workbook fails instead of prompting in the hidden Excel) and closed without saving. Flattening
   formulas and unhiding tabs happen only in that in-memory copy.
